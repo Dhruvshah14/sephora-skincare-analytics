@@ -75,7 +75,7 @@ Sephora shoppers lean on stars, favorites and price to pick skincare, and Sephor
 > Raw data is **not** included in this repo (it's over GitHub's file size limit). Download it from the links above.
 
 ### Entity Relationship Diagram
-<p align="center"><img src="assets/erd.png" alt="ERD" width="90%"></p>
+<p align="center"><img src="/erd.png" alt="ERD" width="90%"></p>
 
 ---
 
